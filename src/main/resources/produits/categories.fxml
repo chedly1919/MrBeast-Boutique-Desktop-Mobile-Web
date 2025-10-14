@@ -1,0 +1,70 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.image.Image?>
+<?import javafx.scene.image.ImageView?>
+<?import javafx.scene.layout.AnchorPane?>
+<?import javafx.scene.layout.BorderPane?>
+<?import javafx.scene.layout.Pane?>
+<?import javafx.scene.shape.Circle?>
+<?import javafx.scene.text.Font?>
+<?import javafx.scene.text.Text?>
+
+<AnchorPane maxHeight="-Infinity" maxWidth="-Infinity" minHeight="-Infinity" minWidth="-Infinity" prefHeight="600.0" prefWidth="1366.0" xmlns="http://javafx.com/javafx/21" xmlns:fx="http://javafx.com/fxml/1" fx:controller="controllers.produits.categoriesController">
+   <children>
+      <BorderPane style="-fx-background-color: white;" />
+      <BorderPane layoutX="291.0" layoutY="187.0" style="-fx-background-color: white;" />
+      <Circle fill="WHITE" layoutX="563.0" layoutY="232.0" radius="100.0" stroke="BLACK" strokeType="INSIDE" />
+      <Circle fill="WHITE" layoutX="818.0" layoutY="232.0" radius="100.0" stroke="BLACK" strokeType="INSIDE" />
+      <Circle fill="WHITE" layoutX="548.0" layoutY="486.0" radius="100.0" stroke="BLACK" strokeType="INSIDE" />
+      <Circle fill="WHITE" layoutX="811.0" layoutY="486.0" radius="100.0" stroke="BLACK" strokeType="INSIDE" />
+      <ImageView fitHeight="138.0" fitWidth="158.0" layoutX="492.0" layoutY="163.0" onMouseClicked="#showProductsPageForCat1" pickOnBounds="true" preserveRatio="true">
+         <image>
+            <Image url="@istockphoto-868651322-612x612.jpg" />
+         </image>
+      </ImageView>
+      <ImageView fitHeight="138.0" fitWidth="138.0" layoutX="752.0" layoutY="162.0" onMouseClicked="#showProductsPageForCat2" pickOnBounds="true" preserveRatio="true">
+         <image>
+            <Image url="@female-icon-line-isolated-on-white-background-black-flat-thin-icon-on-modern-outline-style-linear-symbol-and-editable-stroke-simple-and-pixel-perfect-stroke-illustration-vector.jpg" />
+         </image>
+      </ImageView>
+      <ImageView fitHeight="138.0" fitWidth="178.0" layoutX="479.0" layoutY="417.0" onMouseClicked="#showProductsPageForCat3" pickOnBounds="true" preserveRatio="true">
+         <image>
+            <Image url="@images.png" />
+         </image>
+      </ImageView>
+      <ImageView fitHeight="138.0" fitWidth="138.0" layoutX="742.0" layoutY="417.0" onMouseClicked="#showProductsPageForCat4" pickOnBounds="true" preserveRatio="true">
+         <image>
+            <Image url="@ac3d81d71f0a14e442486abc5d47f191.jpg" />
+         </image>
+      </ImageView>
+      <Pane prefHeight="122.0" prefWidth="1366.0" style="-fx-background-color: red;">
+         <children>
+            <Text fill="WHITE" layoutX="508.0" layoutY="76.0" strokeType="OUTSIDE" strokeWidth="0.0" text="Choisir Votre Catégorie">
+               <font>
+                  <Font name="Times New Roman" size="45.0" />
+               </font>
+            </Text>
+         </children>
+      </Pane>
+      <Text layoutX="309.0" layoutY="181.0" strokeType="OUTSIDE" strokeWidth="0.0" text="Vêtements de sport pour hommes" textAlignment="CENTER" wrappingWidth="146.0">
+         <font>
+            <Font name="Times New Roman Bold Italic" size="28.0" />
+         </font>
+      </Text>
+      <Text layoutX="937.0" layoutY="192.0" strokeType="OUTSIDE" strokeWidth="0.0" text="Vêtements de sport pour femmes" textAlignment="CENTER" wrappingWidth="146.0">
+         <font>
+            <Font name="Times New Roman Bold Italic" size="28.0" />
+         </font>
+      </Text>
+      <Text layoutX="277.0" layoutY="487.0" strokeType="OUTSIDE" strokeWidth="0.0" text="Équipements" textAlignment="CENTER" wrappingWidth="170.7999267578125">
+         <font>
+            <Font name="Times New Roman Bold Italic" size="28.0" />
+         </font>
+      </Text>
+      <Text layoutX="918.0" layoutY="480.0" strokeType="OUTSIDE" strokeWidth="0.0" text="Suppléments" textAlignment="CENTER" wrappingWidth="170.7999267578125">
+         <font>
+            <Font name="Times New Roman Bold Italic" size="28.0" />
+         </font>
+      </Text>
+   </children>
+</AnchorPane>

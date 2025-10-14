@@ -1,0 +1,48 @@
+
+r
+java:S1192Ü"ODefine a constant instead of duplicating this literal "smtp.gmail.com" 3 times.(Ê¡­øùÿÿÿÿ8×éòüà1
+r	java:S117E"QRename this local variable to match the regular expression '^[a-z][a-zA-Z0-9]*$'.(Ñƒäùÿÿÿÿ8Ùéòüà1
+q
+java:S2095,"OUse try-with-resources or close this "PreparedStatement" in a "finally" clause.(äíŞÆøÿÿÿÿ8áêòüà1
+r
+java:S2095‘"OUse try-with-resources or close this "PreparedStatement" in a "finally" clause.(“Ó‰Öøÿÿÿÿ8âêòüà1
+q
+java:S2095h"OUse try-with-resources or close this "PreparedStatement" in a "finally" clause.(¿œ÷îùÿÿÿÿ8âêòüà1
+q
+java:S2095>"OUse try-with-resources or close this "PreparedStatement" in a "finally" clause.(·Ç‚æøÿÿÿÿ8âêòüà1
+i
+java:S2095M"GUse try-with-resources or close this "Statement" in a "finally" clause.(î„ú€üÿÿÿÿ8âêòüà1
+r
+java:S2095ş"OUse try-with-resources or close this "PreparedStatement" in a "finally" clause.(¸¶°‘üÿÿÿÿ8âêòüà1
+l
+java:S2095"OUse try-with-resources or close this "PreparedStatement" in a "finally" clause.(ï€¨€8âêòüà1
+r
+java:S2095ƒ"OUse try-with-resources or close this "PreparedStatement" in a "finally" clause.(ƒ»ÊŞûÿÿÿÿ8âêòüà1
+r
+java:S2095±"OUse try-with-resources or close this "PreparedStatement" in a "finally" clause.(“Ó‰Öøÿÿÿÿ8âêòüà1
+X	java:S107"<Method has 9 parameters, which is greater than 7 authorized.(¬¬ò8èêòüà1
+H
+java:S1172"+Remove this unused method parameter "etat".(¬¬ò8êêòüà1
+t
+java:S2737%"WAdd logic to this catch clause or eliminate it and rethrow the exception automatically.(ö™û8ëêòüà1
+t
+java:S27375"WAdd logic to this catch clause or eliminate it and rethrow the exception automatically.(ö™û8ñêòüà1
+t
+java:S2737A"WAdd logic to this catch clause or eliminate it and rethrow the exception automatically.(ö™û8õêòüà1
+o	java:S100E"NRename this method name to match the regular expression '^[a-z][a-zA-Z0-9]*$'.(Ñƒäùÿÿÿÿ8øêòüà1
+]	java:S125L"<This block of commented-out lines of code should be removed.(¥Ü›»ÿÿÿÿÿ8ùêòüà1
+t
+java:S2737l"WAdd logic to this catch clause or eliminate it and rethrow the exception automatically.(ö™û8‚ëòüà1
+t
+java:S2737}"WAdd logic to this catch clause or eliminate it and rethrow the exception automatically.(ö™û8Šëòüà1
+U
+java:S1172Õ"2Remove this unused method parameter "newPassword".(Ó·óÕşÿÿÿÿ8¡ëòüà1
+M	java:S106ó"+Replace this use of System.out by a logger.(¯è‹€ûÿÿÿÿ8­ëòüà1
+M	java:S106ö"+Replace this use of System.err by a logger.(¹—÷äûÿÿÿÿ8®ëòüà1
+^	java:S125¤"<This block of commented-out lines of code should be removed.(ÆÖéùÿÿÿÿ8½ëòüà1
+P
+java:S1128".Remove this unused import 'com.twilio.Twilio'.(„»èşÿÿÿÿ8½ëòüà1
+e
+java:S1128"CRemove this unused import 'com.twilio.rest.lookups.v1.PhoneNumber'.(»”«Úúÿÿÿÿ8½ëòüà1
+T
+java:S1128"2Remove this unused import 'utils.EncryptionUtils'.(úá‘îûÿÿÿÿ8½ëòüà1

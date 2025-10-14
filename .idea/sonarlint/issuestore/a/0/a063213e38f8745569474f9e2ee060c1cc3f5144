@@ -1,0 +1,95 @@
+
+a	java:S112õ"FDefine and throw a dedicated exception instead of using a generic one.(Ò‚Òéüÿÿÿÿ
+a	java:S112û"FDefine and throw a dedicated exception instead of using a generic one.(Ò‚Òéüÿÿÿÿ
+_
+java:S1192õ"HDefine a constant instead of duplicating this literal "Success" 5 times.(‰§•†
+^
+java:S1192³"GDefine a constant instead of duplicating this literal "Error" 12 times.(µûø–
+~
+java:S1192´"bDefine a constant instead of duplicating this literal "Veuillez remplir tous les champs." 3 times.(¾úúÿÿÿÿ
+Q
+java:S1141»"5Extract this nested try block into a separate method.(¡»¢üùÿÿÿÿ
+Q
+java:S1141©"5Extract this nested try block into a separate method.(¡»¢üùÿÿÿÿ
+u	java:S116@"`Rename this field "Cours_col_description" to match the regular expression '^[a-z][a-zA-Z0-9]*$'.(³í€»
+t	java:S116C"ZRename this field "Cours_col_duree" to match the regular expression '^[a-z][a-zA-Z0-9]*$'.(ş¯õ¡ıÿÿÿÿ
+l	java:S116F"WRename this field "Cours_col_id" to match the regular expression '^[a-z][a-zA-Z0-9]*$'.(óíİ·
+q	java:S116I"\Rename this field "Cours_col_Dislike" to match the regular expression '^[a-z][a-zA-Z0-9]*$'.(ï í
+n	java:S116L"YRename this field "Cours_col_Like" to match the regular expression '^[a-z][a-zA-Z0-9]*$'.(È›´å
+r	java:S116O"XRename this field "Cours_col_nom" to match the regular expression '^[a-z][a-zA-Z0-9]*$'.(ãˆï¾úÿÿÿÿ
+v	java:S116R"\Rename this field "Cours_col_contenu" to match the regular expression '^[a-z][a-zA-Z0-9]*$'.(œ³ÿÛúÿÿÿÿ
+|	java:S116U"bRename this field "Commentaire_col_contenu" to match the regular expression '^[a-z][a-zA-Z0-9]*$'.(«¼´Æùÿÿÿÿ
+‚	java:S116X"hRename this field "Commentaire_col_idCommentaire" to match the regular expression '^[a-z][a-zA-Z0-9]*$'.(›¨‚ßùÿÿÿÿ
+|	java:S116["bRename this field "Commentaire_col_idCours" to match the regular expression '^[a-z][a-zA-Z0-9]*$'.(ƒ†€³ıÿÿÿÿ
+q	java:S116^"WRename this field "ContenuCours" to match the regular expression '^[a-z][a-zA-Z0-9]*$'.(ıò¬„üÿÿÿÿ
+u	java:S116a"[Rename this field "DescriptionCours" to match the regular expression '^[a-z][a-zA-Z0-9]*$'.(¹ÀÜ®ûÿÿÿÿ
+j	java:S116d"URename this field "DureeCours" to match the regular expression '^[a-z][a-zA-Z0-9]*$'.(úâÿ‰
+i	java:S116g"TRename this field "main_form" to match the regular expression '^[a-z][a-zA-Z0-9]*$'.(ûÔ³Ö
+c	java:S116s"NRename this field "Tri" to match the regular expression '^[a-z][a-zA-Z0-9]*$'.(Ä²­Ÿ
+o	java:S116"URename this field "cours_form" to match the regular expression '^[a-z][a-zA-Z0-9]*$'.(…Ñ¿Ãşÿÿÿÿ
+r	java:S116‚"WRename this field "reviews_form" to match the regular expression '^[a-z][a-zA-Z0-9]*$'.(ıŸğîùÿÿÿÿ
+s	java:S116…"]Rename this field "ContenuCommentaire" to match the regular expression '^[a-z][a-zA-Z0-9]*$'.(åÿ€á
+p
+java:S1450"TRemove the "image" field and declare it as a local variable in the relevant methods.(“Æ²²ıÿÿÿÿ
+d	java:S100“"NRename this method name to match the regular expression '^[a-z][a-zA-Z0-9]*$'.(¡æËê
+d	java:S100™"NRename this method name to match the regular expression '^[a-z][a-zA-Z0-9]*$'.(†°½ú
+„
+java:S1130Ÿ"nRemove the declaration of thrown exception 'java.sql.SQLException', as it cannot be thrown from method's body.(ùç«R
+Š
+java:S1130¥"nRemove the declaration of thrown exception 'java.sql.SQLException', as it cannot be thrown from method's body.(Á¤øêıÿÿÿÿ
+Y
+java:S2696í"6Make the enclosing method "static" or remove this set.(µã™¿ıÿÿÿÿ8£âĞ¢á1
+T
+java:S2696ï"6Make the enclosing method "static" or remove this set.(Èìğ8¤âĞ¢á1
+T
+java:S2696†"6Make the enclosing method "static" or remove this set.(öÇ¡•8ÅâĞ¢á1
+T
+java:S2696’"6Make the enclosing method "static" or remove this set.(ºÌ°—8áâĞ¢á1
+T
+java:S2696Ò"6Make the enclosing method "static" or remove this set.(Èìğ8€ãĞ¢á1
+Y
+java:S2696Ô"6Make the enclosing method "static" or remove this set.(µã™¿ıÿÿÿÿ8‚ãĞ¢á1
+T
+java:S2696˜"6Make the enclosing method "static" or remove this set.(Èìğ8ãĞ¢á1
+Y
+java:S2696š"6Make the enclosing method "static" or remove this set.(µã™¿ıÿÿÿÿ8ŸãĞ¢á1
+T
+java:S2696‹"6Make the enclosing method "static" or remove this set.(íğ˜¬8¾ãĞ¢á1
+Y
+java:S2696"6Make the enclosing method "static" or remove this set.(Æ™¸ñøÿÿÿÿ8ÀãĞ¢á1
+V
+java:S1117©":Rename "image" which hides the field declared at line 141.(‰–¦öşÿÿÿÿ
+i	java:S100³"NRename this method name to match the regular expression '^[a-z][a-zA-Z0-9]*$'.(ËÇ•œüÿÿÿÿ
+d	java:S100·"NRename this method name to match the regular expression '^[a-z][a-zA-Z0-9]*$'.(°ÇÎà
+8	java:S131Ã""Add a default case to this switch.(•ã˜§
+p
+java:S6204Ç"RReplace this usage of 'Stream.collect(Collectors.toList())' with 'Stream.toList()'(ª™¨¹8ŞãĞ¢á1
+p
+java:S6204Ì"RReplace this usage of 'Stream.collect(Collectors.toList())' with 'Stream.toList()'(ª™¨¹8àãĞ¢á1
+p
+java:S6204Ñ"RReplace this usage of 'Stream.collect(Collectors.toList())' with 'Stream.toList()'(ª™¨¹8âãĞ¢á1
+p
+java:S6204Ö"RReplace this usage of 'Stream.collect(Collectors.toList())' with 'Stream.toList()'(ª™¨¹8äãĞ¢á1
+p
+java:S6204ò"RReplace this usage of 'Stream.collect(Collectors.toList())' with 'Stream.toList()'(ª™¨¹8îãĞ¢á1
+d	java:S100ø"NRename this method name to match the regular expression '^[a-z][a-zA-Z0-9]*$'.(³êØ€
+Q
+java:S1854ÿ":Remove this useless assignment to local variable "writer".(æÙú
+B
+java:S1481ÿ"+Remove this unused "writer" local variable.(æÙú
+R	java:S125"<This block of commented-out lines of code should be removed.(›ä‡Ö
+R	java:S125˜"<This block of commented-out lines of code should be removed.(Û°Ù¦
+W
+java:S1128"5Remove this unused import 'javafx.event.ActionEvent'.(î•¯¼ıÿÿÿÿ8¦äĞ¢á1
+Y
+java:S1128"7Remove this unused import 'javafx.scene.chart.XYChart'.(„¯„ıÿÿÿÿ8§äĞ¢á1
+Q
+java:S1128"4Remove this unused import 'java.awt.event.KeyEvent'.(¬ğİÍ8¨äĞ¢á1
+M
+java:S1128"0Remove this unused import 'java.sql.Connection'.(¥ËôÖ8©äĞ¢á1
+Y
+java:S1128"7Remove this unused import 'java.sql.PreparedStatement'.(òÄ™ƒÿÿÿÿÿ8©äĞ¢á1
+K
+java:S1128 "/Remove this unused import 'java.sql.ResultSet'.(ˆóÚw8ªäĞ¢á1
+O
+java:S1128."-Remove this unused import 'utils.MyDataBase'.(£öÿéúÿÿÿÿ8ªäĞ¢á1

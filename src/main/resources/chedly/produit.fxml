@@ -1,0 +1,58 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.TableColumn?>
+<?import javafx.scene.control.TableView?>
+<?import javafx.scene.control.TextField?>
+<?import javafx.scene.image.Image?>
+<?import javafx.scene.image.ImageView?>
+<?import javafx.scene.layout.AnchorPane?>
+<?import javafx.scene.layout.BorderPane?>
+<?import javafx.scene.shape.Rectangle?>
+<?import javafx.scene.text.Font?>
+<?import javafx.scene.text.Text?>
+
+<AnchorPane fx:id="main_form" prefHeight="633.0" prefWidth="832.0" xmlns="http://javafx.com/javafx/21" xmlns:fx="http://javafx.com/fxml/1" fx:controller="controllers.chedly.produitController">
+    <children>
+        <Rectangle arcHeight="5.0" arcWidth="5.0" fill="#ff1f1f" height="633.0" layoutX="2.0" layoutY="1.0" stroke="BLACK" strokeType="INSIDE" width="350.0" />
+        <TextField fx:id="id_produit" layoutX="14.0" layoutY="186.0" promptText="ID" />
+        <TextField fx:id="nomp" layoutX="14.0" layoutY="229.0" promptText="Nom" />
+        <TextField fx:id="descriptionp" layoutX="14.0" layoutY="272.0" promptText="Description" />
+        <TextField fx:id="prixp" layoutX="14.0" layoutY="308.0" promptText="Prix" />
+        <TextField fx:id="stockp" layoutX="14.0" layoutY="344.0" promptText="Stock" />
+        <Button layoutX="11.0" layoutY="590.0" mnemonicParsing="false" onAction="#ajouterProduit" text="Ajouter" />
+        <BorderPane layoutX="352.0" layoutY="5.0" style="-fx-border-style: red;">
+            <center>
+                <TableView fx:id="tablep" onMouseClicked="#rowClicked" prefHeight="448.0" prefWidth="479.0" style="-fx-border-color: red;">
+                    <columns>
+                        <TableColumn fx:id="idColumn" prefWidth="75.0" text="ID" />
+                        <TableColumn fx:id="nomColumn" prefWidth="75.0" text="Nom" />
+                        <TableColumn fx:id="descriptionColumn" prefWidth="75.0" text="Description" />
+                        <TableColumn fx:id="prixColumn" prefWidth="75.0" text="Prix" />
+                        <TableColumn fx:id="stockColumn" prefWidth="75.0" text="Stock" />
+                        <TableColumn fx:id="nomcColumn" prefWidth="75.0" text="Categorie" />
+                    </columns>
+                </TableView>
+            </center>
+        </BorderPane>
+        <Button layoutX="173.0" layoutY="590.0" mnemonicParsing="false" onAction="#supprimerProduit" text="Supprimer" />
+        <ImageView fitHeight="179.0" fitWidth="179.0" layoutX="65.0" layoutY="-18.0" pickOnBounds="true" preserveRatio="true">
+            <image>
+                <Image url="@logo.png" />
+            </image>
+        </ImageView>
+        <TextField fx:id="nomc" layoutX="14.0" layoutY="553.0" promptText="Categorie" />
+        <Button fx:id="Importbtn" layoutX="235.0" layoutY="432.0" mnemonicParsing="false" onAction="#importbtn" text="Import" />
+        <Button layoutX="90.0" layoutY="590.0" mnemonicParsing="false" onAction="#updateproduit" text="Modifier" />
+        <BorderPane layoutX="11.199999809265137" layoutY="387.0" style="-fx-background-color: white;" AnchorPane.rightAnchor="621.0">
+            <center>
+                <ImageView fx:id="dashimageview" fitHeight="150.0" fitWidth="200.0" pickOnBounds="true" preserveRatio="true" />
+            </center>
+        </BorderPane>
+        <Text fill="WHITE" layoutX="41.0" layoutY="161.0" strokeType="OUTSIDE" strokeWidth="0.0" text="Welcome" textAlignment="CENTER" underline="true" wrappingWidth="226.78306007385254">
+            <font>
+                <Font size="27.0" />
+            </font>
+        </Text>
+    </children>
+</AnchorPane>

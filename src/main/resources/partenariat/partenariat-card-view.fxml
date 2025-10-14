@@ -1,0 +1,70 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.image.Image?>
+<?import javafx.scene.image.ImageView?>
+<?import javafx.scene.layout.AnchorPane?>
+<?import javafx.scene.text.Font?>
+<?import javafx.scene.text.Text?>
+<?import org.controlsfx.control.Rating?>
+
+<AnchorPane onMouseClicked="#selectCard" prefHeight="450.0" prefWidth="346.0" style="-fx-background-color: #f58989; -fx-background-radius: 25; -fx-border-color: black; -fx-border-radius: 25; -fx-border-width: 3;" xmlns="http://javafx.com/javafx/21" xmlns:fx="http://javafx.com/fxml/1" fx:controller="controllers.partenariat.PartenariatCardView">
+   <children>
+      <ImageView fx:id="img" fitHeight="156.0" fitWidth="211.0" layoutX="67.0" layoutY="20.0" pickOnBounds="true" preserveRatio="true" />
+      <Text layoutX="39.0" layoutY="201.0" strokeType="OUTSIDE" strokeWidth="0.0" text="Nom">
+         <font>
+            <Font name="System Bold" size="15.0" />
+         </font></Text>
+      <Text layoutX="39.0" layoutY="238.0" strokeType="OUTSIDE" strokeWidth="0.0" text="Date debut">
+         <font>
+            <Font name="System Bold" size="15.0" />
+         </font></Text>
+      <Text layoutX="39.0" layoutY="276.0" strokeType="OUTSIDE" strokeWidth="0.0" text="Date fin">
+         <font>
+            <Font name="System Bold" size="15.0" />
+         </font></Text>
+      <Text layoutX="39.0" layoutY="315.0" strokeType="OUTSIDE" strokeWidth="0.0" text="Description">
+         <font>
+            <Font name="System Bold" size="15.0" />
+         </font></Text>
+      <ImageView fitHeight="43.0" fitWidth="43.0" layoutX="225.0" layoutY="393.0" onMouseClicked="#gotoFacebookPage" pickOnBounds="true" preserveRatio="true">
+         <image>
+            <Image url="@fb.png" />
+         </image></ImageView>
+      <ImageView fitHeight="43.0" fitWidth="43.0" layoutX="289.0" layoutY="393.0" onMouseClicked="#gotoInstagramPage" pickOnBounds="true" preserveRatio="true">
+         <image>
+            <Image url="@ig.png" />
+         </image></ImageView>
+      <Label fx:id="lnom" layoutX="166.0" layoutY="186.0" text="Label">
+         <font>
+            <Font size="15.0" />
+         </font>
+      </Label>
+      <Label fx:id="ldatedebut" layoutX="166.0" layoutY="223.0" text="Label">
+         <font>
+            <Font size="15.0" />
+         </font>
+      </Label>
+      <Label fx:id="ldatefin" layoutX="166.0" layoutY="261.0" text="Label">
+         <font>
+            <Font size="15.0" />
+         </font>
+      </Label>
+      <Label fx:id="ldesc" layoutX="166.0" layoutY="300.0" text="Label">
+         <font>
+            <Font size="15.0" />
+         </font>
+      </Label>
+      <ImageView fx:id="btnsupp" fitHeight="43.0" fitWidth="43.0" layoutX="285.0" layoutY="20.0" onMouseClicked="#supprimerPartenariat" pickOnBounds="true" preserveRatio="true">
+         <image>
+            <Image url="@supp.png" />
+         </image>
+      </ImageView>
+      <ImageView fx:id="btnicon" fitHeight="43.0" fitWidth="43.0" layoutX="289.0" layoutY="77.0" onMouseClicked="#modifierPartenariat" pickOnBounds="true" preserveRatio="true">
+         <image>
+            <Image url="@edit.png" />
+         </image>
+      </ImageView>
+      <Rating fx:id="rate" layoutX="78.0" layoutY="338.0" />
+   </children>
+</AnchorPane>

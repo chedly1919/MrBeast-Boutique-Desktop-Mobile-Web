@@ -1,0 +1,53 @@
+
+`	java:S112j"FDefine and throw a dedicated exception instead of using a generic one.(Ò‚Òéüÿÿÿÿ
+e
+java:S1192s"JDefine a constant instead of duplicating this literal "firstname" 3 times.(Á°Òåÿÿÿÿÿ
+]
+java:S1192x"GDefine a constant instead of duplicating this literal "number" 3 times.(ÅõÖ
+a
+java:S1192v"FDefine a constant instead of duplicating this literal "email" 3 times.(üÅ€Áüÿÿÿÿ
+a
+java:S1192w"KDefine a constant instead of duplicating this literal "profilePic" 3 times.(›‹÷Õ
+h
+java:S1192Ä"QDefine a constant instead of duplicating this literal "No User Selected" 3 times.(Œêì
+_
+java:S1192t"IDefine a constant instead of duplicating this literal "lastname" 3 times.(Ÿ¥µ×
+f
+java:S1192r"KDefine a constant instead of duplicating this literal "account_id" 3 times.(øÖµƒÿÿÿÿÿ
+d
+java:S1192u"IDefine a constant instead of duplicating this literal "username" 3 times.(•ò¦×úÿÿÿÿ
+g	java:S117—"QRename this local variable to match the regular expression '^[a-z][a-zA-Z0-9]*$'.(êÏã
+g	java:S117¡"QRename this local variable to match the regular expression '^[a-z][a-zA-Z0-9]*$'.(êÏã
+g	java:S101)"MRename this class name to match the regular expression '^[A-Z][a-zA-Z0-9]*$'.(¿¨‚¯ÿÿÿÿÿ
+V	java:S125^"<This block of commented-out lines of code should be removed.(—³øÁøÿÿÿÿ
+T
+java:S1117">Rename "connectNow" which hides the field declared at line 84.(Ğ«ï`
+T
+java:S1117"=Rename "connectDB" which hides the field declared at line 85.(ÄÃş
+F	java:S106§"+Replace this use of System.out by a logger.(ÌØ”ıÿÿÿÿ
+F	java:S106©"+Replace this use of System.out by a logger.(Ö‹¢¸ûÿÿÿÿ
+T
+java:S1117¶">Rename "connectNow" which hides the field declared at line 84.(Ğ«ï`
+T
+java:S1117·"=Rename "connectDB" which hides the field declared at line 85.(ÄÃş
+A	java:S106Ü"+Replace this use of System.out by a logger.(æòï
+I
+java:S1172ò"2Remove this unused method parameter "actionEvent".(ƒˆÏº
+T
+java:S1117˜">Rename "connectNow" which hides the field declared at line 84.(Ğ«ï`
+T
+java:S1117™"=Rename "connectDB" which hides the field declared at line 85.(ÄÃş
+A	java:S106²"+Replace this use of System.out by a logger.(ıªÏÔ
+A	java:S106´"+Replace this use of System.out by a logger.(ë“–
+c
+java:S2147ê"ECombine this catch with the one at line 360, which has the same body.(‰Ã÷À8ØÌòüà1
+T
+java:S1117ø"=Rename "connectDB" which hides the field declared at line 85.(ÄÃş
+A	java:S106ù"+Replace this use of System.out by a logger.(—¼ñç
+A	java:S106ú"+Replace this use of System.out by a logger.(Ø¼¢ƒ
+b
+java:S1128"@Remove this unused import 'com.itextpdf.text.DocumentException'.(œûœıÿÿÿÿ8°Íòüà1
+F
+java:S1128 ")Remove this unused import 'java.io.File'.(†Ğ¥Å8±Íòüà1
+9
+java:S1128""Remove this duplicated import.(ñìÁ„üÿÿÿÿ

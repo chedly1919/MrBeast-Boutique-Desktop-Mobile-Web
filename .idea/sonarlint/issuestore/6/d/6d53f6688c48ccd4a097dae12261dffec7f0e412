@@ -1,0 +1,10 @@
+
+g	java:S101"MRename this class name to match the regular expression '^[A-Z][a-zA-Z0-9]*$'.(Ã‰‚¹ûÿÿÿÿ
+M
+java:S1172"2Remove this unused method parameter "actionEvent".(¢Æ­¹üÿÿÿÿ
+H
+java:S1172'"2Remove this unused method parameter "actionEvent".(ó¸‰ğ
+3
+java:S2119E"Save and re-use this "Random".(¼İÅf
+J
+java:S1128"(Remove this unused import 'models.User'.(ì¤·ÿÿÿÿÿ8¾Ù­ á1

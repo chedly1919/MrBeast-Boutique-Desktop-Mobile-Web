@@ -1,0 +1,27 @@
+
+q
+java:S1450A"[Remove the "selectedFile" field and declare it as a local variable in the relevant methods.(ËÜ¬×
+G
+java:S1172]",Remove this unused method parameter "event".(®”öÞýÿÿÿÿ
+W	java:S125¡"<This block of commented-out lines of code should be removed.(»¹æëúÿÿÿÿ
+b
+java:S5998±"LRefactor this repetition that can lead to a stack overflow for large inputs.(õæˆB
+H
+java:S1172Á",Remove this unused method parameter "event".(Ü³¼°þÿÿÿÿ
+[
+java:S1117É"?Rename "fileChooser" which hides the field declared at line 64.(¬Úÿÿÿÿÿ
+X
+java:S1858Ó"A"getPath" returns a string, there's no need to call "toString()".(ãŽÛ„
+F	java:S106Õ"+Replace this use of System.out by a logger.(÷Ò¡Ãúÿÿÿÿ
+]
+java:S1858Õ"A"getPath" returns a string, there's no need to call "toString()".(÷Ò¡Ãúÿÿÿÿ
+A	java:S106×"+Replace this use of System.out by a logger.(ö¬
+R	java:S125Ü"<This block of commented-out lines of code should be removed.(ŒåÄË
+I
+java:S1128".Remove this unused import 'com.twilio.Twilio'.(„»žèþÿÿÿÿ
+^
+java:S1128"CRemove this unused import 'com.twilio.rest.lookups.v1.PhoneNumber'.(»”«Úúÿÿÿÿ
+N
+java:S1128"8Remove this unused import 'java.security.MessageDigest'.(Œð²»
+F
+java:S1068C"0Remove this unused "currentStage" private field.(í¥­‰

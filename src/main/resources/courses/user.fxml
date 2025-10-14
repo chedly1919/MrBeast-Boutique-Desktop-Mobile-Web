@@ -1,0 +1,205 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import java.lang.String?>
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.control.TextArea?>
+<?import javafx.scene.control.TextField?>
+<?import javafx.scene.image.Image?>
+<?import javafx.scene.image.ImageView?>
+<?import javafx.scene.layout.AnchorPane?>
+<?import javafx.scene.layout.BorderPane?>
+<?import javafx.scene.layout.StackPane?>
+<?import javafx.scene.shape.Line?>
+<?import javafx.scene.text.Font?>
+
+<!--<?import javafx.scene.media.MediaView?>-->
+
+<StackPane maxHeight="-Infinity" maxWidth="-Infinity" minHeight="-Infinity" minWidth="-Infinity" prefHeight="600.0" prefWidth="1366.0" xmlns="http://javafx.com/javafx/21" xmlns:fx="http://javafx.com/fxml/1" fx:controller="controllers.courses.user">
+    <children>
+        <AnchorPane fx:id="main_form" prefHeight="622.0" prefWidth="1366.0">
+            <children>
+                <BorderPane prefHeight="656.0" prefWidth="985.6" AnchorPane.bottomAnchor="0.0" AnchorPane.leftAnchor="0.0" AnchorPane.rightAnchor="0.0" AnchorPane.topAnchor="0.0">
+                    <left>
+                        <AnchorPane prefHeight="581.0" prefWidth="209.0" BorderPane.alignment="CENTER">
+                            <children>
+                                <AnchorPane prefHeight="606.0" prefWidth="210.0" style="-fx-background-color: #ff0023;" stylesheets="@dashboard.css" AnchorPane.bottomAnchor="7.0" AnchorPane.leftAnchor="0.0" AnchorPane.rightAnchor="0.0" AnchorPane.topAnchor="0.0">
+                                    <children>
+                                        <Label layoutX="43.0" layoutY="274.0" text="Nos Cours" textFill="WHITE">
+                                            <font>
+                                                <Font name="Tahoma Bold" size="24.0" />
+                                            </font>
+                                        </Label>
+                                        <Line endX="52.0" layoutX="128.0" layoutY="304.0" startX="-100.0" stroke="WHITE" />
+                                    </children>
+                                    <styleClass>
+                                        <String fx:value="nav" />
+                                        <String fx:value="nav-border" />
+                                    </styleClass>
+                                </AnchorPane>
+                            </children>
+                        </AnchorPane>
+                    </left>
+                    <center>
+                        <AnchorPane prefHeight="200.0" prefWidth="1046.0" BorderPane.alignment="CENTER">
+                            <children>
+                                <AnchorPane fx:id="form_general" prefHeight="613.0" prefWidth="1157.0" AnchorPane.bottomAnchor="0.0" AnchorPane.leftAnchor="0.0" AnchorPane.rightAnchor="0.0" AnchorPane.topAnchor="0.0">
+                                    <children>
+                                        <AnchorPane layoutX="14.0" layoutY="14.0" prefHeight="200.0" prefWidth="250.0" stylesheets="@dashboard.css">
+                                            <styleClass>
+                                                <String fx:value="white-bg" />
+                                                <String fx:value="shadow" />
+                                            </styleClass>
+                                            <children>
+                                                <ImageView fitHeight="200.0" fitWidth="250.0" pickOnBounds="true">
+                                                    <image>
+                                                        <Image url="@abdo.jpg" />
+                                                    </image>
+                                                </ImageView>
+                                            </children>
+                                        </AnchorPane>
+                                        <AnchorPane layoutX="398.0" layoutY="14.0" prefHeight="200.0" prefWidth="251.0" stylesheets="@dashboard.css" AnchorPane.bottomAnchor="398.0" AnchorPane.leftAnchor="398.0" AnchorPane.rightAnchor="507.0" AnchorPane.topAnchor="14.0">
+                                            <styleClass>
+                                                <String fx:value="white-bg" />
+                                                <String fx:value="shadow" />
+                                            </styleClass>
+                                            <children>
+                                                <ImageView fitHeight="200.0" fitWidth="250.0" pickOnBounds="true">
+                                                    <image>
+                                                        <Image url="@bras.jpg" />
+                                                    </image>
+                                                </ImageView>
+                                            </children>
+                                        </AnchorPane>
+                                        <AnchorPane layoutX="782.0" layoutY="14.0" prefHeight="200.0" prefWidth="250.0" stylesheets="@dashboard.css">
+                                            <styleClass>
+                                                <String fx:value="white-bg" />
+                                                <String fx:value="shadow" />
+                                            </styleClass>
+                                            <children>
+                                                <ImageView fitHeight="200.0" fitWidth="250.0" pickOnBounds="true">
+                                                    <image>
+                                                        <Image url="@chest.jpg" />
+                                                    </image>
+                                                </ImageView>
+                                            </children>
+                                        </AnchorPane>
+                                        <AnchorPane layoutX="14.0" layoutY="314.0" prefHeight="200.0" prefWidth="250.0" stylesheets="@dashboard.css">
+                                            <styleClass>
+                                                <String fx:value="white-bg" />
+                                                <String fx:value="shadow" />
+                                            </styleClass>
+                                            <children>
+                                                <ImageView fitHeight="200.0" fitWidth="250.0" pickOnBounds="true">
+                                                    <image>
+                                                        <Image url="@dos.jpg" />
+                                                    </image>
+                                                </ImageView>
+                                            </children>
+                                        </AnchorPane>
+                                        <AnchorPane layoutX="398.0" layoutY="314.0" prefHeight="200.0" prefWidth="250.0" stylesheets="@dashboard.css">
+                                            <styleClass>
+                                                <String fx:value="white-bg" />
+                                                <String fx:value="shadow" />
+                                            </styleClass>
+                                            <children>
+                                                <ImageView fitHeight="200.0" fitWidth="250.0" pickOnBounds="true">
+                                                    <image>
+                                                        <Image url="@epaules.jpg" />
+                                                    </image>
+                                                </ImageView>
+                                            </children>
+                                        </AnchorPane>
+                                        <AnchorPane layoutX="782.0" layoutY="314.0" prefHeight="200.0" prefWidth="250.0" stylesheets="@dashboard.css">
+                                            <styleClass>
+                                                <String fx:value="white-bg" />
+                                                <String fx:value="shadow" />
+                                            </styleClass>
+                                            <children>
+                                                <ImageView fitHeight="200.0" fitWidth="250.0" pickOnBounds="true">
+                                                    <image>
+                                                        <Image url="@jambes.jpg" />
+                                                    </image>
+                                                </ImageView>
+                                            </children>
+                                        </AnchorPane>
+                                        <Button layoutX="59.0" layoutY="233.0" mnemonicParsing="false" onAction="#ABDO" styleClass="btn" stylesheets="@dashboard.css" text="Consulter Cours ABDO" />
+                                        <Button layoutX="443.0" layoutY="233.0" mnemonicParsing="false" onAction="#BRAS" styleClass="btn" stylesheets="@dashboard.css" text="Consulter Cours BRAS" />
+                                        <Button layoutX="817.0" layoutY="233.0" mnemonicParsing="false" onAction="#POITRINE" styleClass="btn" stylesheets="@dashboard.css" text="Consulter Cours POITRINE" />
+                                        <Button layoutX="64.0" layoutY="531.0" mnemonicParsing="false" onAction="#DOS" styleClass="btn" stylesheets="@dashboard.css" text="Consulter Cours DOS" />
+                                        <Button layoutX="432.0" layoutY="531.0" mnemonicParsing="false" onAction="#EPAULES" styleClass="btn" stylesheets="@dashboard.css" text="Consulter Cours EPAULES" />
+                                        <Button layoutX="821.0" layoutY="531.0" mnemonicParsing="false" onAction="#JAMBES" styleClass="btn" stylesheets="@dashboard.css" text="Consulter Cours JAMBES" />
+                                    </children>
+                                </AnchorPane>
+                                <AnchorPane fx:id="form_cours" prefHeight="608.8" prefWidth="1047.2" visible="false" AnchorPane.bottomAnchor="0.0" AnchorPane.leftAnchor="0.0" AnchorPane.rightAnchor="0.0" AnchorPane.topAnchor="0.0">
+                                    <children>
+                                        <AnchorPane layoutX="14.0" layoutY="14.0" prefHeight="587.0" prefWidth="554.0" stylesheets="@dashboard.css">
+                                            <styleClass>
+                                                <String fx:value="white-bg" />
+                                                <String fx:value="shadow" />
+                                            </styleClass>
+                                            <children>
+                                                <TextArea fx:id="ContenuCours" editable="false" layoutX="19.0" layoutY="124.0" prefHeight="430.0" prefWidth="515.0" wrapText="true" />
+                                                <Label layoutX="19.0" layoutY="14.0" prefHeight="27.0" prefWidth="98.0" text="Nom Cours">
+                                                    <font>
+                                                        <Font name="System Bold" size="18.0" />
+                                                    </font>
+                                                </Label>
+                                                <Label layoutX="203.0" layoutY="88.0" prefHeight="27.0" prefWidth="165.0" text="Contenu de Cours" textAlignment="CENTER">
+                                                    <font>
+                                                        <Font name="System Bold" size="18.0" />
+                                                    </font>
+                                                </Label>
+                                                <TextField fx:id="DureeCours" editable="false" layoutX="477.0" layoutY="14.0" prefHeight="26.0" prefWidth="56.0" styleClass="white-bg" stylesheets="@dashboard.css" />
+                                                <Label layoutX="270.0" layoutY="14.0" prefHeight="27.0" prefWidth="206.0" text="Durée cours en minutes">
+                                                    <font>
+                                                        <Font name="System Bold" size="18.0" />
+                                                    </font>
+                                                </Label>
+                                                <TextField fx:id="NomCours" editable="false" layoutX="123.0" layoutY="14.0" prefHeight="26.0" prefWidth="113.0" styleClass="white-bg" stylesheets="@dashboard.css" />
+                                                <Button layoutX="232.0" layoutY="58.0" mnemonicParsing="false" onAction="#translateSelectedCours" styleClass="btn" stylesheets="@dashboard.css" text="Translate" />
+                                            </children>
+                                        </AnchorPane>
+                                        <AnchorPane layoutX="579.0" layoutY="14.0" prefHeight="454.0" prefWidth="454.0" stylesheets="@dashboard.css">
+                                            <styleClass>
+                                                <String fx:value="white-bg" />
+                                                <String fx:value="shadow" />
+                                            </styleClass>
+                                            <children>
+                                                <Button layoutX="132.0" layoutY="367.0" mnemonicParsing="false" onAction="#ajouterCommentaire" prefHeight="46.0" prefWidth="190.0" styleClass="btn" stylesheets="@dashboard.css" text="Ajouter Un Commentaire" />
+                                                <Button layoutX="171.0" layoutY="294.0" mnemonicParsing="false" onAction="#DislikeButtonClicked" prefHeight="32.0" prefWidth="39.0" styleClass="disl-btn" stylesheets="@dashboard.css">
+                                                    <graphic>
+                                                        <ImageView fitHeight="32.0" fitWidth="39.0" preserveRatio="true">
+                                                            <image>
+                                                                <Image url="@dislike.png" />
+                                                            </image>
+                                                        </ImageView>
+                                                    </graphic>
+                                                </Button>
+                                                <Button layoutX="233.0" layoutY="294.0" mnemonicParsing="false" onAction="#likeButtonClicked" prefHeight="32.0" prefWidth="39.0" styleClass="l-btn" stylesheets="@dashboard.css">
+                                                    <graphic>
+                                                        <ImageView fitHeight="32.0" fitWidth="39.0" preserveRatio="true">
+                                                            <image>
+                                                                <Image url="@like.png" />
+                                                            </image>
+                                                        </ImageView>
+                                                    </graphic>
+                                                </Button>
+                                    <ImageView fx:id="imageCours" fitHeight="237.0" fitWidth="358.0" layoutX="48.0" layoutY="36.0" pickOnBounds="true" />
+                                            </children>
+                                        </AnchorPane>
+                                        <Button layoutX="713.0" layoutY="520.0" mnemonicParsing="false" onAction="#retourner" prefHeight="53.0" prefWidth="186.0" stylesheets="@dashboard.css" text="Retourner au Cours">
+                                            <styleClass>
+                                                <String fx:value="btnRetourner" />
+                                                <String fx:value="btn" />
+                                            </styleClass></Button>
+                                    </children>
+                                </AnchorPane>
+                            </children>
+                        </AnchorPane>
+                    </center>
+                </BorderPane>
+            </children>
+        </AnchorPane>
+    </children>
+</StackPane>

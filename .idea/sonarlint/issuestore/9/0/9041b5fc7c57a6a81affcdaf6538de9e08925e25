@@ -1,0 +1,22 @@
+
+a	java:S112¯"FDefine and throw a dedicated exception instead of using a generic one.(Ò‚Òéüÿÿÿÿ
+b	java:S101"MRename this class name to match the regular expression '^[A-Z][a-zA-Z0-9]*$'.(õ¼şß
+p
+java:S1450C"[Remove the "userServices" field and declare it as a local variable in the relevant methods.(üúí5
+c	java:S100i"NRename this method name to match the regular expression '^[a-z][a-zA-Z0-9]*$'.(ÙĞà
+B
+java:S1172i",Remove this unused method parameter "event".(ÙĞà
+h
+java:S3776n"RRefactor this method to reduce its Cognitive Complexity from 26 to the 15 allowed.(‘¿å
+B
+java:S1172n",Remove this unused method parameter "event".(‘¿å
+[
+java:S1117~"@Rename "userServices" which hides the field declared at line 67.(¤´ˆ²ÿÿÿÿÿ
+F	java:S106‰"+Replace this use of System.out by a logger.(±ÔëÙşÿÿÿÿ
+A	java:S106‹"+Replace this use of System.out by a logger.(Âæ“ú
+N
+java:S1172Ë"2Remove this unused method parameter "actionEvent".(©µüœüÿÿÿÿ
+4
+java:S2119ã"Save and re-use this "Random".(¼İÅf
+E
+java:S1068C"0Remove this unused "userServices" private field.(üúí5

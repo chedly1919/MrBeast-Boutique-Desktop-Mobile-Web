@@ -1,0 +1,183 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.control.RadioButton?>
+<?import javafx.scene.control.TableColumn?>
+<?import javafx.scene.control.TableView?>
+<?import javafx.scene.control.ToggleGroup?>
+<?import javafx.scene.image.Image?>
+<?import javafx.scene.image.ImageView?>
+<?import javafx.scene.layout.AnchorPane?>
+<?import javafx.scene.shape.Line?>
+<?import javafx.scene.text.Font?>
+<?import javafx.scene.text.Text?>
+<?import org.controlsfx.control.Rating?>
+
+<AnchorPane maxHeight="-Infinity" maxWidth="-Infinity" minHeight="-Infinity" minWidth="-Infinity" prefHeight="600.0" prefWidth="1366.0" xmlns="http://javafx.com/javafx/21" xmlns:fx="http://javafx.com/fxml/1" fx:controller="controllers.chedly.GuiCommandController">
+   <children>
+      <AnchorPane layoutX="-1.0" minWidth="-Infinity" prefHeight="838.0" prefWidth="1366.0" style="-fx-background-color: #ffffff; -fx-background-radius: 10;">
+         <children>
+            <Label layoutX="34.0" layoutY="20.0" text="1. Cordonnées">
+               <font>
+                  <Font size="25.0" />
+               </font>
+            </Label>
+            <Label fx:id="nomPrenom2" layoutX="34.0" layoutY="65.0" text="Med Chedly Bahles" textAlignment="CENTER">
+               <font>
+                  <Font name="System Bold" size="17.0" />
+               </font>
+            </Label>
+            <Line endX="100.0" endY="-36.600006103515625" layoutX="380.0" layoutY="75.0" startX="100.0" startY="515.2000122070312" stroke="#b9b1b1" strokeDashOffset="2.0" />
+            <Label layoutX="33.0" layoutY="132.0" text="2. Mode de livraison">
+               <font>
+                  <Font size="25.0" />
+               </font>
+            </Label>
+            <Label fx:id="address1" layoutX="32.0" layoutY="85.0" prefHeight="26.0" prefWidth="202.0" text="Ariana">
+               <font>
+                  <Font size="17.0" />
+               </font>
+            </Label>
+            <Label layoutX="620.0" layoutY="33.0" text="4. Détails de livraisons">
+               <font>
+                  <Font size="25.0" />
+               </font>
+            </Label>
+            <RadioButton fx:id="ADEX" layoutX="14.0" layoutY="256.0" mnemonicParsing="false" prefHeight="26.0" prefWidth="290.0" text="Livraison à domicile : avec ADEX">
+               <font>
+                  <Font size="17.0" />
+               </font>
+               <toggleGroup>
+                  <ToggleGroup fx:id="modeLivraison" />
+               </toggleGroup>
+            </RadioButton>
+            <RadioButton fx:id="FIRST" layoutX="14.0" layoutY="190.0" mnemonicParsing="false" prefHeight="26.0" prefWidth="358.0" text="Livraison à domicile : avec FIRST DELIVERY" toggleGroup="$modeLivraison">
+               <font>
+                  <Font size="17.0" />
+               </font>
+            </RadioButton>
+            <Label layoutX="32.0" layoutY="340.0" text="3. Mode de paiement">
+               <font>
+                  <Font size="25.0" />
+               </font>
+            </Label>
+            <RadioButton fx:id="payCash" layoutX="10.0" layoutY="400.0" mnemonicParsing="false" prefHeight="26.0" prefWidth="351.0" text="Paiement CASH a la livraison">
+               <font>
+                  <Font size="17.0" />
+               </font>
+               <toggleGroup>
+                  <ToggleGroup fx:id="modePayement" />
+               </toggleGroup>
+            </RadioButton>
+            <Button fx:id="confirmerCommande" layoutX="699.0" layoutY="461.0" mnemonicParsing="false" onAction="#ajouterCommande" prefHeight="31.0" prefWidth="202.0" styleClass="button4" stylesheets="@styles.css" text="Confirmer la commande">
+               <font>
+                  <Font name="System Bold" size="15.0" />
+               </font>
+            </Button>
+            <Line endX="456.5999755859375" endY="347.6000061035156" fill="RED" layoutX="544.0" layoutY="80.0" startX="91.0" startY="348.0" stroke="#b9b1b1" strokeDashOffset="2.0" />
+            <Label layoutX="649.0" layoutY="369.0" text="Sous totale">
+               <font>
+                  <Font name="System Bold" size="18.0" />
+               </font>
+            </Label>
+            <Label layoutX="649.0" layoutY="394.0" text="Montant livraison">
+               <font>
+                  <Font name="System Bold" size="18.0" />
+               </font>
+            </Label>
+            <Label layoutX="649.0" layoutY="428.0" text="Totale">
+               <font>
+                  <Font name="System Bold" size="18.0" />
+               </font>
+            </Label>
+            <Label fx:id="sousTotale" layoutX="912.0" layoutY="369.0" text="145.000">
+               <font>
+                  <Font name="System Bold" size="18.0" />
+               </font>
+            </Label>
+            <Label layoutX="912.0" layoutY="394.0" text="7.000">
+               <font>
+                  <Font name="System Bold" size="18.0" />
+               </font>
+            </Label>
+            <Label fx:id="totalCommand" layoutX="912.0" layoutY="428.0" text="147.000">
+               <font>
+                  <Font name="System Bold" size="18.0" />
+               </font>
+            </Label>
+            <RadioButton fx:id="VISA" layoutX="10.0" layoutY="447.0" mnemonicParsing="false" text="Visa" toggleGroup="$modePayement">
+               <font>
+                  <Font size="18.0" />
+               </font>
+            </RadioButton>
+            <RadioButton fx:id="MASTER" layoutX="10.0" layoutY="505.0" mnemonicParsing="false" prefHeight="26.0" prefWidth="183.0" text="Master Card" toggleGroup="$modePayement">
+               <font>
+                  <Font size="17.0" />
+               </font>
+            </RadioButton>
+            <ImageView fitHeight="26.0" fitWidth="74.0" layoutX="122.0" layoutY="449.0" pickOnBounds="true" preserveRatio="true">
+               <image>
+                  <Image url="@credit.png" />
+               </image>
+            </ImageView>
+            <ImageView fitHeight="53.0" fitWidth="74.0" layoutX="208.0" layoutY="496.0" pickOnBounds="true" preserveRatio="true">
+               <image>
+                  <Image url="@master-card.png" />
+               </image>
+            </ImageView>
+            <ImageView fitHeight="66.0" fitWidth="56.0" layoutX="296.0" layoutY="385.0" pickOnBounds="true" preserveRatio="true">
+               <image>
+                  <Image url="@cash.png" />
+               </image>
+            </ImageView>
+            <ImageView fitHeight="66.0" fitWidth="56.0" layoutX="324.0" layoutY="241.0" pickOnBounds="true" preserveRatio="true">
+               <image>
+                  <Image url="@adex.png" />
+               </image>
+            </ImageView>
+            <ImageView fitHeight="76.0" fitWidth="79.0" layoutX="352.0" layoutY="168.0" pickOnBounds="true" preserveRatio="true">
+               <image>
+                  <Image url="@first-delivery.png" />
+               </image>
+            </ImageView>
+            <Button fx:id="pdf" layoutX="555.0" layoutY="517.0" mnemonicParsing="false" onAction="#genererFacture" prefHeight="27.0" prefWidth="158.0" text="Imprimer votre facture">
+               <font>
+                  <Font name="System Bold" size="13.0" />
+               </font>
+            </Button>
+            <Button fx:id="mail" layoutX="901.0" layoutY="517.0" mnemonicParsing="false" onAction="#mailOnAction" prefHeight="27.0" prefWidth="158.0" text="Recevoir un mail">
+               <font>
+                  <Font name="System Bold" size="13.0" />
+               </font>
+            </Button>
+            <ImageView fx:id="qrCodeImageView" fitHeight="107.0" fitWidth="135.0" layoutX="1146.0" layoutY="176.0" pickOnBounds="true" preserveRatio="true" />
+            <Text layoutX="1133.0" layoutY="149.0" strokeType="OUTSIDE" strokeWidth="0.0" text="Scanner notre QR code pour">
+               <font>
+                  <Font name="System Bold" size="12.0" />
+               </font>
+            </Text>
+            <Text layoutX="1112.0" layoutY="167.0" strokeType="OUTSIDE" strokeWidth="0.0" text="contacter notre service aprés vente" wrappingWidth="202.4000000000001">
+               <font>
+                  <Font name="System Bold" size="12.0" />
+               </font>
+            </Text>
+            <Rating fx:id="Rate" layoutX="1126.0" layoutY="399.0" />
+            <TableView fx:id="tableC" layoutX="614.0" layoutY="80.0" onMouseClicked="#rowClicked" prefHeight="258.0" prefWidth="406.0">
+               <columns>
+                  <TableColumn fx:id="dateC" prefWidth="75.0" text="comDate" />
+                  <TableColumn fx:id="costC" prefWidth="75.0" text="totalCost" />
+                  <TableColumn fx:id="payC" prefWidth="75.0" text="payMethod" />
+                  <TableColumn fx:id="livC" prefWidth="75.0" text="livMethod" />
+                  <TableColumn fx:id="etatC" prefWidth="112.80001220703127" text="etatCommande" />
+               </columns>
+            </TableView>
+            <Text layoutX="1148.0" layoutY="373.0" strokeType="OUTSIDE" strokeWidth="0.0" text="Notez Notre Service">
+               <font>
+                  <Font name="System Bold" size="14.0" />
+               </font>
+            </Text>
+         </children>
+      </AnchorPane>
+   </children>
+</AnchorPane>

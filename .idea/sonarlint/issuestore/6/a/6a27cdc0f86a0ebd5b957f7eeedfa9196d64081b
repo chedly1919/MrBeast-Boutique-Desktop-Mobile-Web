@@ -1,0 +1,19 @@
+
+j
+java:S1192R"ODefine a constant instead of duplicating this literal "smtp.gmail.com" 3 times.(Ê¡­øùÿÿÿÿ
+j
+java:S2095E"OUse try-with-resources or close this "PreparedStatement" in a "finally" clause.(½¨“Ðúÿÿÿÿ
+q
+java:S2095;"OUse try-with-resources or close this "PreparedStatement" in a "finally" clause.(½¨“Ðúÿÿÿÿ8‘óÐ¢á1
+i
+java:S2095*"GUse try-with-resources or close this "Statement" in a "finally" clause.(é°Áµþÿÿÿÿ8’óÐ¢á1
+M
+java:S1172K"2Remove this unused method parameter "newPassword".(Ó·óÕþÿÿÿÿ
+E	java:S106i"+Replace this use of System.out by a logger.(¯è‹€ûÿÿÿÿ
+E	java:S106l"+Replace this use of System.err by a logger.(¹—÷äûÿÿÿÿ
+F
+java:S1128")Remove this unused import 'models.Cours'.(Ã÷æš8þóÐ¢á1
+;
+java:S1128"%Remove this unused import 'java.sql'.(´Ý…Å
+4
+java:S1128"Remove this duplicated import.(¬µŽ²

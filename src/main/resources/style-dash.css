@@ -1,0 +1,15 @@
+.activeLink,
+.activeLink:hover {
+    -fx-background-color: #000;
+}
+
+.nav-links {
+    -fx-background-radius: 30px;
+    -fx-border-radius: 30px;
+    -fx-transition: all 2s ease;
+    -fx-cursor: hand;
+}
+
+.nav-links:hover {
+    -fx-background-color: #ffffff0c;
+}

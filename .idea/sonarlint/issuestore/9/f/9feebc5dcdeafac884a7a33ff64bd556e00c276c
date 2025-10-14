@@ -1,0 +1,37 @@
+
+`	java:S112w"FDefine and throw a dedicated exception instead of using a generic one.(Ò‚Òéüÿÿÿÿ
+a	java:S112£"FDefine and throw a dedicated exception instead of using a generic one.(Ò‚Òéüÿÿÿÿ
+h	java:S112Ã"FDefine and throw a dedicated exception instead of using a generic one.(Ò‚Òéüÿÿÿÿ8…¢úà1
+h	java:S112Å"FDefine and throw a dedicated exception instead of using a generic one.(¼ÿ¾¹ÿÿÿÿÿ8…¢úà1
+g	java:S101%"MRename this class name to match the regular expression '^[A-Z][a-zA-Z0-9]*$'.(¶ßîÄúÿÿÿÿ
+p
+java:S1450Q"[Remove the "userServices" field and declare it as a local variable in the relevant methods.(üúí5
+V	java:S125R"<This block of commented-out lines of code should be removed.(›ûı¡ÿÿÿÿÿ
+H
+java:S1172|"2Remove this unused method parameter "actionEvent".(Ôò‡Ó
+X
+java:S1117’"<Rename "imageUrl" which hides the field declared at line 90.(ãø­²úÿÿÿÿ
+F	java:S106Ÿ"+Replace this use of System.out by a logger.(Í–¸™şÿÿÿÿ
+T
+java:S1117¸"=Rename "connectDB" which hides the field declared at line 89.(ÀüÂ•
+]
+java:S1075¹"ARefactor your code to get this URI from a customizable parameter.(Œ¯Óíüÿÿÿÿ
+\
+java:S1117Ë"@Rename "userServices" which hides the field declared at line 81.(¤´ˆ²ÿÿÿÿÿ
+b
+java:S5998’"LRefactor this repetition that can lead to a stack overflow for large inputs.(õæˆB
+X
+java:S1858©"A"getPath" returns a string, there's no need to call "toString()".(ãÛ„
+F	java:S106«"+Replace this use of System.out by a logger.(÷Ò¡Ãúÿÿÿÿ
+]
+java:S1858«"A"getPath" returns a string, there's no need to call "toString()".(÷Ò¡Ãúÿÿÿÿ
+A	java:S106­"+Replace this use of System.out by a logger.(ö¬
+H	java:S106Â"+Replace this use of System.out by a logger.(Âæ“ú8Ï†¢úà1
+d
+java:S1128"GRemove this unused import 'javafx.beans.property.SimpleStringProperty'.(ûĞùÑ8ƒ€‚Ÿá1
+h
+java:S1128"KRemove this unused import 'javafx.scene.control.cell.PropertyValueFactory'.(àÎ¬õ8„€‚Ÿá1
+T
+java:S1128"2Remove this unused import 'utils.EncryptionUtils'.(úá‘îûÿÿÿÿ8„€‚Ÿá1
+B
+java:S1128"%Remove this unused import 'java.awt'.(ï´µ©8„€‚Ÿá1
